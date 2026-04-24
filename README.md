@@ -7,6 +7,10 @@ A terminal-based Formula 1 race strategy game written in C++17. Race 20 cars acr
 
 ---
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f5a08c2d-5e33-468e-9e35-c596bf5d817c" width="85%">
+</p>
+
 ## Gameplay
 
 Each lap you decide: **stay out** or **pit**. If you pit, you choose a tyre compound. Meanwhile 19 AI drivers race their own strategies — some aggressive, some conservative — and safety cars can redraw the whole picture.
